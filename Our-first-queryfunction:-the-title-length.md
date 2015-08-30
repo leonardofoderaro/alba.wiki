@@ -19,4 +19,5 @@ here we should notice a few more things:
 - when dealing with string params we have to use fields defined as "string" type inside schema.xml
 
 we could also add a field alias to get more readable results:
+
     fl=isin,author,title,titlelen:alba(len,string=title_str)

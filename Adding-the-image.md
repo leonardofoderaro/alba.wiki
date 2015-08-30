@@ -11,8 +11,10 @@ This is the code necessary to construct the url:
 
     @AlbaPlugin
     public class MyAlbaPlugins {
+
       @DocTransformer(name = "amazonImageUrl")
       public void addAmazonImagePath(SolrDocument doc) {
+
         String isin = doc.getFieldValue("isin").toString();
 		
         String imagePath =  "";
@@ -20,7 +22,9 @@ This is the code necessary to construct the url:
         imagePath = "http://images.amazon.com/images/P/" + isin + ".01._PB__.jpg";
 		
         doc.setField("image", imagePath);
+
       }
+
     }
 
 build, deploy, restart your collection

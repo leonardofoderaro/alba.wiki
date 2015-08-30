@@ -18,6 +18,6 @@ here we should notice a few more things:
 - the second parameter (the string to measure) is passed WITHOUT quotes: in this way we're telling to the framework that we're interested in the field value. if we passed the param string="hello world" the result would have been 11
 - when dealing with string params we have to use fields defined as "string" type inside schema.xml
 
-we could also add a field alias to get more readable results:
+we can also add a field alias to get more readable results:
 
     fl=isin,author,title,titlelen:alba(len,string=title_str)

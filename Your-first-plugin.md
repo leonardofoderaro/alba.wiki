@@ -14,6 +14,8 @@ add the dependency to your project:
 Step 2:
 create the container for our plugin 
 
+    package com.example.alba.helloworld;
+
     @AlbaPlugin
     public class MyFirstAlbaPlugin {  
 

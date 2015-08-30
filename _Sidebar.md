@@ -2,7 +2,7 @@
 
 [Setup](https://github.com/leonardofoderaro/alba/wiki/Setup)
 
-[Before you write your first plugin](https://github.com/leonardofoderaro/alba/wiki/Prerequisites)
+[Before starting](https://github.com/leonardofoderaro/alba/wiki/Before-starting)
 
 [Your first plugin](https://github.com/leonardofoderaro/alba/wiki/Your-first-plugin)
 

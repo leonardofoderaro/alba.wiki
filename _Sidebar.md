@@ -11,3 +11,5 @@
 [Calculating the title length](https://github.com/leonardofoderaro/alba/wiki/Your-first-queryfunction:-the-title-length)
 
 [Normalizing the author field](https://github.com/leonardofoderaro/alba/wiki/Normalizing-the-author-field)
+
+[Discounting old books](https://github.com/leonardofoderaro/alba/wiki/discounting-old-books)

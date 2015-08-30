@@ -51,6 +51,6 @@ and add it to the standard request handler:
 
 Of course you can choose a different name instead of 'alba'. 
 
-
+Please refer to the albabooks-solr-collection repo for a complete example.
 
 

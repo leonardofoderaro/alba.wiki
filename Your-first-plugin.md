@@ -1,0 +1,33 @@
+Our first plugin will be the classic "Hello World" example.
+
+More specifically, we'll create a DocTransfomer which will add a new field to our docs with the value "Hello, World!".
+
+Step 1:
+add the dependency to your project:
+
+    <dependency>
+      <groupId>alba</groupId>
+      <artifactId>alba</artifactId>
+      <version>0.1.0-SNAPSHOT</version>
+    </dependency>
+
+Step 2:
+create the container for our plugin 
+
+    @AlbaPlugin
+    public class MyFirstAlbaPlugin {  
+
+      @DocTransformer(name="helloworld")  
+      public void hello(SolrDocument doc) {
+        doc.setField("newfield", "Hello, World!")
+      }
+
+    }
+
+
+
+
+
+
+
+

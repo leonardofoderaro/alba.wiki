@@ -21,3 +21,6 @@ here we should notice a few more things:
 we can also add a field alias to get more readable results:
 
     fl=isin,author,title,titlelen:alba(len,string=title_str)
+
+Of course we can also sort on our new function:
+    sort=alba(len,string=title_str) desc

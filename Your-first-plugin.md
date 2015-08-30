@@ -26,6 +26,13 @@ create the container for our plugin
 
     }
 
+Step 3:
+build with maven package, copy the jar in your Solr's custom lib, restart your collection.
+
+Step 4:
+add [alba name=helloworld] to your Solr request to see the new field in action.
+
+
 
 
 

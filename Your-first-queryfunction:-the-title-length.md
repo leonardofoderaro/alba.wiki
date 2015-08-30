@@ -1,3 +1,8 @@
+Consider this scenario:
+we'd like to give a small boost to the books with longer title.
+Normally we'd need to reindex our data, and probably it is the recommended way to do it.
+With Alba, we can just create a new function:
+
     @AlbaPlugin   
     public class MyFirstPlugin {
       
@@ -22,5 +27,6 @@ we can also add a field alias to get more readable results:
 
     fl=isin,author,title,titlelen:alba(len,string=title_str)
 
-Of course we can also sort on our new function:
-    sort=alba(len,string=title_str) desc
+Finally, we can apply the boost we need:
+    bf=alba(len,string=title_str)^0.3
+

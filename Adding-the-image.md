@@ -31,7 +31,7 @@ build, deploy, restart your collection
 
 then, to see it in action just add these parameters to your search:
 
-fl=isin,[alba name="amazonImageUrl"],image
+    fl=isin,[alba name="amazonImageUrl"],image
 
 Please notice a few things:
 - the isin field must be added, otherwise it will not be available inside the transformer method

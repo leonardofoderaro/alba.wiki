@@ -15,13 +15,15 @@ This is the code necessary to construct the url:
       @DocTransformer(name = "amazonImageUrl")
       public void addAmazonImagePath(SolrDocument doc) {
 
-        String isin = doc.getFieldValue("isin").toString();
+        if (doc.getFieldValue("isin") != null) {
+          String isin = doc.getFieldValue("isin").toString();
 		
-        String imagePath =  "";
+          String imagePath =  "";
 		
-        imagePath = "http://images.amazon.com/images/P/" + isin + ".01._PB__.jpg";
+          imagePath = "http://images.amazon.com/images/P/" + isin + ".01._PB__.jpg";
 		
-        doc.setField("image", imagePath);
+          doc.setField("image", imagePath);
+        }
 
       }
 

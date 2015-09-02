@@ -6,5 +6,7 @@ Since we already wrote the helper function needed to decide if a book is eligibl
 		return isEligibleForDiscount(year, treshold);
 	}
 
-then we obtain:
+
+then we get:
+
     fl=isin,title,year,price,eligibleForDiscount:alba(eligibleForDiscount,year=year,treshold=20)

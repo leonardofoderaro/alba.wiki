@@ -24,7 +24,7 @@ and use it to build the functionquery:
 
 To see in action:
 
-    fl=isin,title,year,price,discounted:alba(discount,year=year,price=price,age=20)
+    fl=isin,title,year,price,discounted_price:alba(discount,year=year,price=price,age=20)
 
 Again, please notice that we're passing explicitly the fields needed by our function (year and price)
 

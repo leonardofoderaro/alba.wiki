@@ -1,5 +1,7 @@
 # Setup
 
+You can try the framework and follow the tutorial without modifying your existing SolrCloud installation using the pre-built Docker container. More information here.
+
 This guide assumes you already have a working SolrCloud instance.
 
 1) Copy the project's jar in a folder and configure your solrconfig.xml accordingly, eg:

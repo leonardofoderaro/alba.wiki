@@ -8,7 +8,7 @@ for this purpose, we can create a simple helper function:
 		return ((currentYear - year) >= age);
 	}
 
-and use it in a functionquery:
+and use it to build the functionquery:
 
     @Function(name="discount", description="applies 10% discount on books older than X years")
     public Float discount(@Param(name="age", description="the book's age on which apply the discount") int age, 
@@ -22,4 +22,9 @@ and use it in a functionquery:
      }
 
 
+To see in action:
+
+    fl=isin,title,year,price,discounted:alba(discount,year=year,price=price,age=20)
+
+Again, please notice that we're passing explicitly the fields needed by our function (year and price)
 

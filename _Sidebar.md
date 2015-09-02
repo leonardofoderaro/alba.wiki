@@ -15,3 +15,5 @@
 [Normalizing the author field](https://github.com/leonardofoderaro/alba/wiki/Normalizing-the-author-field)
 
 [Discounting old books](https://github.com/leonardofoderaro/alba/wiki/discounting-old-books)
+
+[Marking discounted books](https://github.com/leonardofoderaro/alba/wiki/Marking-discounted-books)

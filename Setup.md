@@ -1,6 +1,6 @@
 # Setup
 
-You can try the framework and follow the tutorial without modifying your existing SolrCloud installation using the pre-built Docker container. More information here.
+You can try the framework and follow the tutorial without modifying your existing SolrCloud installation using the pre-built Docker container. More information [here](https://github.com/leonardofoderaro/alba/wiki/Setup-with-Docker).
 
 This guide assumes you already have a working SolrCloud instance.
 

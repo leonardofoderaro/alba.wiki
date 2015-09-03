@@ -1,4 +1,4 @@
-Since we already wrote the helper function needed to decide if a book is eligible for discount we can use it to build a FunctionQuery to enrich add to our documents a boolean flag:
+Since we already have the helper function needed to decide if a book is eligible for discount, we can use it to build a FunctionQuery to add to our documents this new information:
 
 	@FunctionQuery(name="eligibleForDiscount", description="true if the book is older than X years")
 	public Boolean eligibleForDiscount(@Param(name="year", description="the book's publishing year") int year,

@@ -20,4 +20,7 @@
 
 [Formatting the output - Part 1 of 3](https://github.com/leonardofoderaro/alba/wiki/Formatting-the-output-with-a-ResponseWriter)
 
+[Formatting the output - Part 2 of 3](https://github.com/leonardofoderaro/alba/wiki/Binding-the-results-to-a-custom-bean)
+
+
 [Serializing to custom XML schema](https://github.com/leonardofoderaro/alba/wiki/Custom-XML-Response)

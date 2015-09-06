@@ -19,4 +19,4 @@ In the example collection we have this schema:
 
 In the following pages we'll see how we can write simple Solr plugins (e.g. functionqueries) using the Alba Framework.
 
-In this tutorial you'll see often one plugin per class, to keep things easy while explaining single concepts; however it's possible -and practical- to have more plugins inside the same class. Please refer to the albabooks-plugin repo for a complete example.
+In this tutorial you'll see often one plugin per class, to keep things easy while explaining single concepts; however it's possible -and practical- to have more plugins whitin the same class. Please refer to the albabooks-plugin repo for a complete example.

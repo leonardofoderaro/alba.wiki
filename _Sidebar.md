@@ -18,4 +18,6 @@
 
 [Marking discounted books](https://github.com/leonardofoderaro/alba/wiki/Marking-discounted-books)
 
+[Formatting the output - Part 1 of 3](https://github.com/leonardofoderaro/alba/wiki/Formatting-the-output-with-a-ResponseWriter)
+
 [Serializing to custom XML schema](https://github.com/leonardofoderaro/alba/wiki/Custom-XML-Response)

@@ -1,1 +1,1 @@
-Welcome to the alba wiki!
+Welcome to the alba wiki! Please to navigate the tutorial.

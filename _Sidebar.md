@@ -22,5 +22,4 @@
 
 [Formatting the output - Part 2 of 3](https://github.com/leonardofoderaro/alba/wiki/Binding-the-results-to-a-custom-bean)
 
-
-[Serializing to custom XML schema](https://github.com/leonardofoderaro/alba/wiki/Custom-XML-Response)
+[Formatting the output - Part 3 of 3](https://github.com/leonardofoderaro/alba/wiki/Custom-XML-Response)

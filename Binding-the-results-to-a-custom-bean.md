@@ -57,3 +57,4 @@ then we can create our new ResponseWriter:
 
 	}
 
+That's all! The Framework will bind the results for us using a SolrJ's DocumentObjectBinder instance.  

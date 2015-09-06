@@ -4,7 +4,7 @@
 
 [Setup with Docker](https://github.com/leonardofoderaro/alba/wiki/Setup-with-Docker)
 
-[Before starting](https://github.com/leonardofoderaro/alba/wiki/Before-starting)
+[Getting started](https://github.com/leonardofoderaro/alba/wiki/Before-starting)
 
 [Your first plugin](https://github.com/leonardofoderaro/alba/wiki/Your-first-plugin)
 

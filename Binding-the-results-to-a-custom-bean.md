@@ -11,7 +11,7 @@ It would be nice to rewrite it like this:
                 writer.write(book.title + "\n\r");
         }
    
-To obtain this result, we first need to define the Book class:
+To get this result, we first need to define the Book class:
 
     import org.apache.solr.client.solrj.beans.Field;
 

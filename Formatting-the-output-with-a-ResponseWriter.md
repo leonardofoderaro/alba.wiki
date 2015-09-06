@@ -13,6 +13,7 @@ A custom ResponseWriter enable us to format (or serialize, as we'll seen later) 
 
 
 to call it:
+
         fl=author,title&wt=plain
 
 

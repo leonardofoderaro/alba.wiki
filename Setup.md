@@ -48,7 +48,7 @@ and add it to the standard request handler:
  
         <queryParser name="alba" class="alba.solr.core.DynamicQueryParser" />
  
-        <queryResponseWriter name="alba" class="alba.solr.core.DynamicResponseWriter" />
+        <queryResponseWriter name="alba" class="alba.solr.core.AlbaResponseWriter" />
 
 
 Of course you can choose a different name instead of 'alba'. 

@@ -7,6 +7,7 @@ We can also to get a serialized version of the binded beans. Something like this
 Of course we could achieve this result with an XLST filter, but with Alba we can do it in an even simpler way, using JAXB.
 
 First, we need to modify our Book bean to add the necessary annotations:
+
     @XmlRootElement(name="book")
     @XmlAccessorType(XmlAccessType.PUBLIC_MEMBER)
     public class Book {

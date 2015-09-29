@@ -10,7 +10,7 @@
 
 [Adding the book cover](https://github.com/leonardofoderaro/alba/wiki/Adding-the-book-cover)
 
-[Calculating the title length](https://github.com/leonardofoderaro/alba/wiki/Your-first-queryfunction:-the-title-length)
+[Calculating the title length](https://github.com/leonardofoderaro/alba/wiki/Your-first-Function-Query:-the-title-length)
 
 [Normalizing the author field](https://github.com/leonardofoderaro/alba/wiki/Normalizing-the-author-field)
 
